@@ -3,9 +3,25 @@ const express = require('express');
 
 const app = express();
 
-app.get("/", (requisicao, resposta) => {
-    resposta.send("Hello word");
-})
+const usuarios = [
+    {
+        id: 1,
+        nome: 'José',
+        idade: 40
+    },
+
+    {
+        id: 2,
+        nome: 'Maria',
+        idade: 22
+    },
+
+    {
+        id: 3,
+        nome: 'Lucas',
+        idade: 10
+    }
+]
 
 http.createServer(app).listen(3000, () => {
     console.log("Servidor iniciado");
