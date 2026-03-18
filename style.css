@@ -1,0 +1,30 @@
+:root {
+    --cor-de-fundo: #00030C;
+    --cor-branco-principal: #FFFFFF;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    color: var(--cor-branco-principal);
+}
+
+.cabecalho {
+    padding: 3% 0 0 15%;
+}
+
+.cabecalho__menu {
+    display: flex;
+    gap: 80px;
+}
+
+.cabecalho__menu__link {
+    color: var(--cor-branco-principal);
+    text-decoration: none;
+    font-size: 1.5em;
+}
